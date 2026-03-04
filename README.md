@@ -1,14 +1,15 @@
-# Task Manager Desktop Application
+# Pulse
 
-A local task management and reminder desktop application built with Electron + React.
+A modern desktop task management app with calendar, todo boards, and gantt charts.
 
 ## Features
 
-- Calendar reminders with multiple views
-- Todo boards with drag-and-drop
-- Gantt chart for long-term planning
-- Dark/Light theme support
-- System notifications with sound
+- **Calendar** - Create events with reminders, multiple view options
+- **Todo Boards** - Organize tasks with drag-and-drop, color coding
+- **Gantt Chart** - Visual timeline for project planning
+- **Dark/Light Theme** - Toggle between themes in settings
+- **System Tray** - Minimize to tray, run in background
+- **Native Reminders** - Application notifications with sound alerts
 
 ## Development
 
@@ -27,3 +28,10 @@ npm run build:win   # Windows
 npm run build:mac   # macOS
 npm run build:linux # Linux
 ```
+
+## Tech Stack
+
+- Electron + React + TypeScript
+- Tailwind CSS
+- Zustand (State Management)
+- electron-vite (Build Tool)
